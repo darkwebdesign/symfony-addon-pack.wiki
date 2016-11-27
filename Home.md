@@ -1,1 +1,1 @@
-Welcome to the symfony-addon-pack wiki!
+Welcome to the Symfony Add-on Pack wiki!
